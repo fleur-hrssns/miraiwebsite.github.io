@@ -484,6 +484,58 @@ h3 {
     text-align: center;
 }
 
+.pricing {
+    padding: 64px 0;
+    background-color: var(--lichtgroen);
+}
+
+.pricing-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+}
+
+.pricings {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin: 40px auto 0;
+}
+
+.pricing-free, .pricing-premium {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 32px;
+    border-radius: 16px;
+    background-color: var(--wit);
+}
+
+.pricing-premium {
+    border: 2px solid var(--groen);
+}
+
+.price {
+    color: var(--groen);
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.price span {
+    color: var(--tekst);
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-top: 24px;
+    border-top: 1px solid var(--lichtgroen);
+}
+
 @media (min-width: 600px) {
     .navbar, .container, .cta, .hero {
         padding-left: 40px;
@@ -601,6 +653,11 @@ h3 {
 
     .scenario-before, .scenario-after {
         padding: 40px;
+    }
+
+    .pricings {
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
     }
 
 }
