@@ -396,6 +396,94 @@ h2 {
     border-top: 1px solid var(--lichtgroen);
 }
 
+.how-it-works {
+    padding: 64px 0;
+}
+
+.steps-heading, .scenario-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+    margin-top: 40px;
+}
+
+.step {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.step-number {
+    width: 48px;
+    border-radius: 24px;
+    font-size: 20px;
+    line-height: 48px;
+    text-align: center;
+    background-color: var(--groen);
+    color: var(--wit);
+}
+
+h3 {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 32px;
+}
+
+.scenario {
+    padding: 64px 0;
+    background-color: var(--lichtgroen);
+}
+
+.scenario-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 40px;
+}
+
+.scenario {
+    padding: 64px 0;
+    background-color: var(--lichtgroen);
+}
+
+.scenario-before, .scenario-after {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 32px;
+    border-radius: 16px;
+    background-color: var(--wit);
+}
+
+.scenario-after {
+    background-color: var(--groen);
+    color: var(--wit);
+}
+
+.scenario-after .label {
+    color: var(--geel);
+}
+
+.result {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--lichtgroen);
+}
+
+.scenario-note {
+    margin-top: 48px;
+    text-align: center;
+}
+
 @media (min-width: 600px) {
     .navbar, .container, .cta, .hero {
         padding-left: 40px;
@@ -500,6 +588,21 @@ h2 {
         grid-template-columns: 1fr 1fr;
         gap: 24px;
     }
+
+    .steps-heading h2, .scenario-heading h2 {
+        font-size: 40px;
+        line-height: 48px;
+    }
+
+    .steps, .scenario-cards {
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+    }
+
+    .scenario-before, .scenario-after {
+        padding: 40px;
+    }
+
 }
 
 @media (min-width: 1040px) {
@@ -537,6 +640,10 @@ h2 {
 
     .feature-cards {
         grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .steps {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
     }
 }
 
