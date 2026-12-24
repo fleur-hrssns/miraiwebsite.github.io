@@ -642,6 +642,35 @@ h3 {
     color: var(--groen);
 }
 
+.menu-links {
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-links a {
+    padding: 16px;
+    border-bottom: 1px solid var(--lichtgroen);
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.menu-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 140px;
+}
+
+.menu-page {
+    padding-top: 24px;
+    padding-bottom: 40px;
+    border-top: 1px solid var(--lichtgroen);
+}
+
+.close a {
+    text-decoration: none;
+}
+
 @media (min-width: 600px) {
     .navbar, .container, .cta, .hero {
         padding-left: 40px;
@@ -779,6 +808,11 @@ h3 {
     .value-cards, .numbers {
         grid-template-columns: 1fr 1fr;
         gap: 24px;
+    }
+
+    .menu-page {
+        padding-left: 40px;
+        padding-right: 40px;
     }
 }
 
